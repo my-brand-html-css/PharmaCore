@@ -1,7 +1,7 @@
 
 <script setup lang="ts">
 import { ref, computed } from 'vue'
-import UserManagement from './components/userManagement.vue'
+import UserManagement from './components/UserManagement.vue'
 import MedicineInventory from './components/MedicineInventory.vue'
 
 const activePage = ref('Dashboard')
