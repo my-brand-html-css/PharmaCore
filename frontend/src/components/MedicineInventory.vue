@@ -28,7 +28,7 @@ interface Branch {
   name: string
 }
 
-const API = 'http://localhost:5000/api'
+const API = 'https://pharmacore-m0r7.onrender.com/api'
 
 const medicines = ref<Medicine[]>([])
 const branches = ref<Branch[]>([])
